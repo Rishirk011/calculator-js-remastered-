@@ -1,0 +1,41 @@
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main{
+    background-color: #333333;
+    padding: 1.5rem;
+    border-radius: 30px;
+    text-align: center;
+}
+.main .input{
+    display: block;
+    border: none;
+    background-color: white;
+    width: 250px;
+    height: 30px;
+    margin: 0.2rem;
+    text-align: center;
+    font-weight: 600px;
+    font-size: 1.5rem;
+    border-radius: 10px;    
+}
+.main button, input[type="button"]{
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+}
+.main button, .main input{
+    margin: 0.4rem 0.2rem;
+    border: none;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+.main button:hover, .main .del:hover, .main .equal:hover{
+    background-color: orange;
+}
+.main .equal{
+    background-color: orange;
+}
